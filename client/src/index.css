@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans antialiased;
+    @apply bg-gradient-to-br from-desert-beige-50 to-crescent-blue-50;
+    @apply dark:bg-gradient-to-br dark:from-crescent-blue-900 dark:to-deep-green-900;
+    @apply text-gray-800 dark:text-gray-100;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-arabic-heading;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-deep-green-500 hover:bg-deep-green-600 text-white font-semibold py-2 px-4 rounded-lg transition-colors duration-200;
+    @apply dark:bg-deep-green-600 dark:hover:bg-deep-green-700;
+  }
+  
+  .btn-secondary {
+    @apply bg-gray-200 hover:bg-gray-300 text-gray-800 font-semibold py-2 px-4 rounded-lg transition-colors duration-200;
+    @apply dark:bg-gray-700 dark:hover:bg-gray-600 dark:text-gray-200;
+  }
+
+  .arabic-text {
+    @apply font-arabic text-right;
+    direction: rtl;
+  }
+
+  .card {
+    @apply bg-white dark:bg-crescent-blue-800 rounded-lg shadow-md p-6;
+    @apply transition-all duration-300;
+  }
+
+  .card:hover {
+    @apply shadow-lg;
+  }
+}
+
+/* Ramadan Mode Theme */
+.ramadan-mode {
+  --ramadan-primary: #0d9488;
+  --ramadan-secondary: #d4af37;
+}
+
+.ramadan-mode body {
+  background: linear-gradient(to bottom right, #fef3c7, #fde68a);
+}
+
+.ramadan-mode .bg-gradient-to-br {
+  background: linear-gradient(to bottom right, #fef3c7, #fde68a) !important;
+}
+
+/* Night Mode (Sunnah Theme) */
+.night-mode {
+  --night-primary: #102a43;
+  --night-secondary: #243b53;
+}
+
+/* Smooth transitions */
+* {
+  @apply transition-colors duration-200;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-night-sky-900;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-deep-green-600 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-deep-green-500;
+}
+
+/* Parallax Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Glow Effects */
+.glow-effect {
+  filter: drop-shadow(0 0 20px rgba(212, 175, 55, 0.6));
+}
+
+.glow-effect-green {
+  filter: drop-shadow(0 0 20px rgba(13, 148, 136, 0.6));
+}
+
